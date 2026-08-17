@@ -1,0 +1,177 @@
+body{
+    background-color: whitesmoke;
+    color: black;
+    padding: 0;
+    margin: 0;
+}
+button{
+    border-radius: 20px;
+    background-color: red;
+    color: rgb(212, 221, 229);
+    border:none;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 200;
+}
+button:hover{
+    background:white ;
+    cursor: pointer;
+}
+.paradise{
+    background-color: black;
+    color: white;
+    padding: 40px;
+    min-height: 300px;
+    background: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+    url('./Images/max-bohme-Tcw4qRI0Src-unsplash.jpg') no-repeat center/cover;
+    height:90vh;
+    color:white;
+    align-items: center;
+    display: flex;
+    justify-content: cebter;
+    text-align: center;
+    
+}
+.paradise-content h1{
+    font-size: 60px;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+.paradise-content p{
+    font-size: 18px;
+    max-width:700px;
+    margin: 10px auto;
+    line-height: 1.6;
+}
+.navbar{
+    justify-content: center;
+    display:flex;
+}
+ul{
+    display: flex;
+    gap: 40px;
+}
+li{
+    list-style-type: none;
+}
+a:hover{
+    text-decoration: underline;
+    color:brown;
+
+}
+a{
+    text-decoration: none;
+}
+.pics{
+    display: flex;
+    justify-content: center;
+    gap:30px;
+    padding: 50px 25px;
+    
+}
+.card{
+    background: white;
+    border-radius: 15px;
+    box-shadow:0 4px 15pxrgba(0,0,0,0.1);
+    width: 300px;
+    text-align: center;
+    padding: 15px;
+    transition: .3s;
+}
+.card image{
+    width:100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.card figcaption{
+    font-size: 15px;
+    color:black;
+    margin-top: 10px;
+}
+.card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2)
+}
+.info-section{
+    max-width: 900px;
+    margin: 50px auto;
+    padding:0 20px;
+}
+.info-section h2{
+    color:#0a2540 ;
+    margin: 30px 0 15px;
+    font-size: 24px;
+    border-left: 12px;
+}
+.Activity-list{
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat (auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+    padding: 0;
+}
+activity list li{
+    background-color: white;
+    padding: 15px 20px;
+    border-radius: 10px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.08);
+    font-weight: 600;
+    transition:0.3s;
+}
+.activity-list li:hover{
+    transform: translateY(-5px);
+    box-shadow:0 6px 15pxrgba(0,0,0,0,0.15);
+    background: #fff9ed;
+}
+.price-table{
+    width: 100%;
+    max-width: 600px;
+    border-collapse: collapse;
+    margin: 20px 0 40px;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+
+}
+.price-table thead{
+    background: #0a2540;
+    color: white;
+    text-align: left;
+
+}
+.price-table th{
+    padding: 16px 20px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    font-size: 14px;
+
+}
+.price-table td{
+    padding: 14px 20px;
+    border-bottom: 1px solid #e0e6ed;
+
+}
+.price-table tbody tr:hover{
+    background: #fff9ed;
+    transition:0.2s;
+}
+.price-table td:nth-child(2) {
+    color:#e63946;
+    font-weight: bold;
+    font-size: 17px;
+}
+.price-taby tbody tr:last-child td{
+    border-bottom: none;
+}
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
